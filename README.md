@@ -31,8 +31,6 @@ interactive visualisation — all designed to run end-to-end in **Google Colab**
   networks on financial time series forecasting
 - Simultaneously predict returns at **+1, +3, and +5 trading day** horizons
   from a single forward pass
-- Achieve **MAPE < 15%** with the LSTM baseline and **MAPE < 10%** with the
-  TFT proposed model
 - Provide interpretable signals through variable selection weights and
   directional accuracy metrics
 
