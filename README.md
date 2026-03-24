@@ -1,0 +1,2 @@
+# Attention-Based-Deep-Learning-for-Multi-Horizon-Stock-Price-Forecasting
+A complete deep learning pipeline for **multi-horizon stock price forecasting** on Apple Inc. (AAPL). The project compares an LSTM baseline with temporal attention against a fully implemented Temporal Fusion Transformer (TFT) — combining recurrent encoding, variable selection networks and causal self-attention in a single unified model.
